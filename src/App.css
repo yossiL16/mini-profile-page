@@ -1,0 +1,14 @@
+.main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    /* grid-template-rows: 300px;  */
+    gap: 10px;
+    min-height: 95vh;
+}
+.container {
+    height: 100vh;
+}
+
+html {
+    height: 100vh;
+}
